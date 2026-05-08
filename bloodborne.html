@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Bloodborne - Hunter's Dream</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Amatic+SC">
+<style>
+body, html {height: 100%; background-color: #050505;}
+body,h1,h2,h3,h4,h5,h6 {font-family: "Amatic SC", sans-serif; letter-spacing: 2px;}
+.menu {display: none}
+.bgimg {
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-image: url("bb.jpg");
+  min-height: 90%;
+}
+.w3-red { background-color: #5e0000 !important; } 
+.w3-dark-grey { background-color: #1a1a1a !important; }
+</style>
+</head>
+<body>
+
+<div class="w3-top w3-hide-small">
+  <div class="w3-bar w3-xlarge w3-black w3-opacity w3-hover-opacity-off" id="myNavbar">
+    <a href="#" class="w3-bar-item w3-button">O SONHO</a>
+    <a href="#menu" class="w3-bar-item w3-button">ARSENAL</a>
+    <a href="#about" class="w3-bar-item w3-button">LORE</a>
+    <a href="#myMap" class="w3-bar-item w3-button">YHANNAM</a>
+  </div>
+</div>
+  
+<header class="bgimg w3-display-container w3-grayscale-min" id="home">
+  <div class="w3-display-bottomleft w3-padding">
+    <span class="w3-tag w3-xlarge w3-black">A Noite da Caçada Começa</span>
+  </div>
+  <div class="w3-display-middle w3-center">
+    <span class="w3-text-white w3-hide-small" style="font-size:100px">BLOOD<br>BORNE</span>
+    <span class="w3-text-white w3-hide-large w3-hide-medium" style="font-size:60px"><b>BLOODBORNE</b></span>
+    <p><a href="#menu" class="w3-button w3-xxlarge w3-black w3-hover-red">Escolha sua Arma</a></p>
+  </div>
+</header>
+
+<div class="w3-container w3-black w3-padding-64 w3-xxlarge" id="menu">
+  <div class="w3-content">
+  
+    <h1 class="w3-center w3-jumbo" style="margin-bottom:64px">ARSENAL DO CAÇADOR</h1>
+    <div class="w3-row w3-center w3-border w3-border-dark-grey">
+      <a href="javascript:void(0)" onclick="openMenu(event, 'Armas');" id="myLink">
+        <div class="w3-col s4 tablink w3-padding-large w3-hover-red">Armas de Truque</div>
+      </a>
+      <a href="javascript:void(0)" onclick="openMenu(event, 'Itens');">
+        <div class="w3-col s4 tablink w3-padding-large w3-hover-red">Itens</div>
+      </a>
+      <a href="javascript:void(0)" onclick="openMenu(event, 'Runas');">
+        <div class="w3-col s4 tablink w3-padding-large w3-hover-red">Runas</div>
+      </a>
+    </div>
+
+    <div id="Armas" class="w3-container menu w3-padding-32 w3-white">
+      <h1><b>Lâmina Serrilhada</b> <span class="w3-right w3-tag w3-dark-grey w3-round">DEX/STR</span></h1>
+      <p class="w3-text-grey">Eficaz contra feras transformadas. O símbolo do caçador.</p>
+      <hr>
+   
+      <h1><b>Machado de Caçador</b> <span class="w3-right w3-tag w3-dark-grey w3-round">STR</span></h1>
+      <p class="w3-text-grey">Para aqueles que preferem força bruta e alcance longo.</p>
+      <hr>
+      
+      <h1><b>Lâmina do Sepultamento</b> <span class="w3-tag w3-red w3-round">Raro</span><span class="w3-right w3-tag w3-dark-grey w3-round">SKL</span></h1>
+      <p class="w3-text-grey">A arma de Gehrman, o primeiro caçador.</p>
+    </div>
+
+    <div id="Itens" class="w3-container menu w3-padding-32 w3-white">
+      <h1><b>Frasco de Sangue</b> <span class="w3-tag w3-grey w3-round">Essencial</span> <span class="w3-right w3-tag w3-dark-grey w3-round">20x</span></h1>
+      <p class="w3-text-grey">Recupera o HP. O sangue de Yharnam é viciante.</p>
+      <hr>
+   
+      <h1><b>Papel de Raio</b> <span class="w3-right w3-tag w3-dark-grey w3-round">Buff</span></h1>
+      <p class="w3-text-grey">Aplica dano elétrico à arma de truque.</p>
+      <hr>
+      
+      <h1><b>Sino de Invocação</b> <span class="w3-right w3-tag w3-dark-grey w3-round">Co-op</span></h1>
+      <p class="w3-text-grey">Chame outros caçadores para ajudar em sua jornada.</p>
+    </div>
+
+    <div id="Runas" class="w3-container menu w3-padding-32 w3-white">
+      <h1><b>Comunhão</b> <span class="w3-tag w3-grey w3-round">Caryll</span><span class="w3-right w3-tag w3-dark-grey w3-round">Vial+</span></h1>
+      <p class="w3-text-grey">Aumenta o limite de frascos de sangue.</p>
+      <hr>
+   
+      <h1><b>Metamorfose Horária</b> <span class="w3-right w3-tag w3-dark-grey w3-round">HP+</span></h1>
+      <p class="w3-text-grey">Aumenta a vida máxima do caçador.</p>
+    </div><br>
+
+  </div>
+</div>
+
+<div class="w3-container w3-padding-64 w3-dark-grey w3-xlarge" id="about">
+  <div class="w3-content">
+    <h1 class="w3-center w3-jumbo" style="margin-bottom:64px">A Lore</h1>
+    <p>Yharnam, a cidade amaldiçoada, é conhecida por sua milagrosa cura através do sangue. Mas o sangue traz a praga, e a praga traz as feras. Você é um estrangeiro que despertou no Sonho do Caçador após uma transfusão.</p>
+    <p><strong>A Boneca?</strong> <img src="https://i.pinimg.com/originals/90/1b/9e/901b9e07504a376518170c3f59066d9f.jpg" style="width:150px" class="w3-circle w3-right" alt="The Doll">Ela servirá para canalizar seus ecos de sangue em força.</p>
+    <p>Teme o Sangue Antigo.</p>
+    <img src="https://images3.alphacoders.com/651/651515.jpg" style="width:100%" class="w3-margin-top w3-margin-bottom w3-grayscale-max" alt="Yharnam">
+    <h1><b>Fases da Lua</b></h1>
+    
+    <div class="w3-row">
+      <div class="w3-col s6">
+        <p>Crepúsculo: Ativo</p>
+        <p>Lua de Sangue: Perigo</p>
+      </div>
+      <div class="w3-col s6">
+        <p>Pesadelo: Permanente</p>
+        <p>Despertar: ?</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<img src="bd.png" class="w3-image w3-greyscale-max" style="width:100%;" id="myMap">
+
+<div class="w3-container w3-padding-64 w3-black w3-xlarge">
+  <div class="w3-content">
+    <h1 class="w3-center w3-jumbo" style="margin-bottom:64px">Assine o Contrato</h1>
+    <p>Busque o sangue pálido para transcender a caçada.</p>
+    <p><span class="w3-tag w3-red">AVISO!</span> Insight (Discernimento) pode revelar horrores que a mente humana não está preparada para ver.</p>
+    <p class="w3-xxlarge"><strong>Desperte</strong> em uma lanterna ou deixe uma mensagem para outros mundos:</p>
+    <form action="#" target="_blank">
+      <p><input class="w3-input w3-padding-16 w3-border w3-dark-grey w3-text-white" type="text" placeholder="Nome do Caçador" required name="Name"></p>
+      <p><input class="w3-input w3-padding-16 w3-border w3-dark-grey w3-text-white" type="text" placeholder="Nível de Discernimento" required name="Insight"></p>
+      <p><input class="w3-input w3-padding-16 w3-border w3-dark-grey w3-text-white" type="text" placeholder="Mensagem (ex: 'Cuidado com a esquerda')" required name="Message"></p>
+      <p><button class="w3-button w3-red w3-block" type="submit">SUBMETER À IGREJA DA CURA</button></p>
+    </form>
+  </div>
+</div>
+
+<footer class="w3-center w3-black w3-padding-48 w3-xxlarge">
+  <p style="font-size: 15px;">"We are born of the blood, made men by the blood, undone by the blood."</p>
+</footer>
+
+<script>
+function openMenu(evt, menuName) {
+  var i, x, tablinks;
+  x = document.getElementsByClassName("menu");
+  for (i = 0; i < x.length; i++) {
+     x[i].style.display = "none";
+  }
+  tablinks = document.getElementsByClassName("tablink");
+  for (i = 0; i < tablinks.length; i++) {
+     tablinks[i].className = tablinks[i].className.replace(" w3-red", "");
+  }
+  document.getElementById(menuName).style.display = "block";
+  evt.currentTarget.firstElementChild.className += " w3-red";
+}
+document.getElementById("myLink").click();
+</script>
+
+</body>
+</html>
